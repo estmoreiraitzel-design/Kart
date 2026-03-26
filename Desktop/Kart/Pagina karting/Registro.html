@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="InicioSesion.css" />
+  </head>
+  <body>
+    <div class="wrapper2">
+      <div class="box">
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+        <div></div>
+      </div>
+    </div>
+
+    <div class="formulario2">
+      <h1>Registrarse</h1>
+      <form action="Registro.php" method="post">
+        <div class="username2">
+          <input type="text" name="nombre" required />
+          <label>Nombre</label>
+          <span></span>
+        </div>
+
+        <div class="username2">
+          <input type="text" name="apellido" required />
+          <label>Apellido</label>
+          <span></span>
+        </div>
+
+        <div class="fechanacimiento">
+          <label for="Fecha Nacimiento"></label>
+
+          <input
+            name="fecha_nacimiento"
+            type="date"
+            id="start"
+            name="trip-start"
+            value="2006-01-01"
+            min="1950-01-01"
+            max="2025-3-21"
+          />
+        </div>
+        <div class="username2">
+          <input type="text" name="usuario" required />
+          <label>Nombre de usuario</label>
+          <span></span>
+        </div>
+
+        <div class="password">
+          <input type="email" name="correo" required />
+          <label>Correo Electronico</label>
+          <span></span>
+        </div>
+
+        <div class="password">
+          <input type="password" name="contraseña" required />
+          <label>Contraseña</label>
+          <span></span>
+        </div>
+
+        <div class="password">
+          <input type="password" name="contraseña_rep" required />
+          <label>Repetir Contraseña</label>
+          <span></span>
+        </div>
+
+        <input type="submit" value="Iniciar" />
+      </form>
+      <div class="registrarse">
+        <p>
+          ¿Ya tienes una cuenta?<a href="InicioSesion.html">Iniciar Sesion</a>
+        </p>
+      </div>
+    </div>
+  </body>
+</html>

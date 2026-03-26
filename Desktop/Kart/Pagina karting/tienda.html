@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="tienda.css" />
+    <link
+      rel="stylesheet"
+      href="https://use.fontawesome.com/releases/v5.12.1/css/all.css"
+      crossorigin="anonymous"
+    />
+    <title>Productos</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cal+Sans&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <header>
+      <a href="#" class="logo">
+        <img src="imagenes/ayrton-senna-vector-logo-400x400.png" alt="" />
+        
+      </a>
+      <nav>
+        <a href="Index.html" class="link">Inicio</a>
+        <a href="Circuitos.html" class="link">Circuitos</a>
+        <a href="Consejos.html" class="link">Consejos</a>
+        <a href="Registro.html" class="link">Registro</a>
+        <a href="tienda.html" class="link">Tienda</a>
+      </nav>
+      <div class="cart-icon">
+        <i class="fas fa-shopping-cart"></i>
+        <span id="cart-count">0</span>
+      </div>
+    </header>
+
+    <script src="header.js"></script>
+
+    <main>
+      <section class="hero">
+        <div class="container">
+          <h2>Velocidad y Pasión en Cada Curva</h2>
+          <p>
+            Encuentra los mejores accesorios y repuestos para llevar tu kart al
+            siguiente nivel.
+          </p>
+        </div>
+      </section>
+
+      <!--  Búsqueda -->
+      <section class="BusquedaContainer">
+        <input
+          type="text"
+          id="search-input"
+          placeholder="Buscar productos..."
+          
+        />
+      </section>
+
+      <!-- 🏎️ Catálogo -->
+      <section id="productos" class="container">
+        <h2>Nuestro Catálogo <span id="product-count"></span></h2>
+
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-category="todos">
+            Mostrar Todos
+          </button>
+          <button class="filter-btn" data-category="repuestos">Repuestos</button>
+          <button class="filter-btn" data-category="indumentaria">Indumentaria</button>
+          <button class="filter-btn" data-category="seguridad">Seguridad</button>
+          <button class="filter-btn" data-category="accesorios">Accesorios</button>
+        </div>
+
+        <div class="product-grid"></div>
+      </section>
+
+
+      <!-- ✉️ Contacto -->
+      <section id="contacto" class="container">
+        <h2>Contacto y Atención al Cliente</h2>
+        <p>¿Tienes alguna duda? ¡Contáctanos!</p>
+        <form class="contact-form">
+          <input type="text" placeholder="Tu Nombre" required />
+          <input type="email" placeholder="Tu Correo Electrónico" required />
+          <textarea rows="5" placeholder="Tu Mensaje" required></textarea>
+          <button type="submit">Enviar Mensaje</button>
+        </form>
+      </section>
+    </main>
+
+    <!-- 🛒 MODAL DEL CARRITO -->
+    <div id="cart-modal" class="modal">
+      <div class="modal-content">
+        <span class="close-button">&times;</span>
+        <h2><i class="fas fa-shopping-cart"></i> Tu Carrito de Compras</h2>
+        <div id="cart-items"></div>
+        <div class="cart-summary">
+          <p>Total: <span id="cart-total">$0</span></p>
+       
+        </div>
+        <div class="payment-options">
+          <h3>Opciones de Pago</h3>
+          <div class="payment-icons">
+            <i class="fab fa-cc-visa"></i>
+            <i class="fab fa-cc-mastercard"></i>
+            <i class="fab fa-cc-paypal"></i>
+            <i class="fab fa-cc-amex"></i>
+          </div>
+        </div>
+        <button id="checkout-button">Finalizar Compra</button>
+      </div>
+    </div>
+
+<div class="detail-modal" id="detail-modal">
+  <div class="detail-content">
+    <span class="detail-close">&times;</span>
+    <img id="detail-image" src="" alt="Detalle del producto" />
+    <h2 id="detail-title"></h2>
+    <p id="detail-desc"></p>
+    <p id="detail-price" class="price"></p>
+    <button id="detail-add">Agregar al carrito 🛒</button>
+  </div>
+</div>
+  
+
+    <!-- 📢 Notificaciones -->
+    <div id="notification-container"></div>
+
+    <script src="script.js"></script>
+
+    <footer>
+      <div class="container2">
+        <div class="footer-content">
+          <h3>Contactos</h3>
+          <p>Email: airtonmoreira657@gmail.com</p>
+          <p>Numero: +54 3548 59 6181</p>
+          <p>Ubicacion: La Cumbre, Córdoba</p>
+        </div>
+        <div class="footer-content">
+          <h3>Links Rápidos</h3>
+          <ul class="list">
+            <li><a href="Index.html">Inicio</a></li>
+            <li><a href="Consejos.html">Consejos</a></li>
+            <li><a href="Circuitos.html">Circuitos</a></li>
+            <li><a href="tienda.html">Tienda</a></li>
+            <li><a href="Registro.html">Registro</a></li>
+          </ul>
+        </div>
+        <div class="footer-content">
+          <h3>Síguenos</h3>
+          <ul class="social-icons">
+            <li><a href="https://es-la.facebook.com/login.php"><i class="fab fa-facebook"></i></a></li>
+            <li><a href="https://x.com/"><i class="fab fa-twitter"></i></a></li>
+            <li><a href="https://www.instagram.com/"><i class="fab fa-instagram"></i></a></li>
+            <li><a href="https://www.behance.net/airtonmoreira1"><i class="fab fa-behance"></i></a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="botton-bar">
+        <p>&copy; 2025 Kart Argentino. Todos los derechos reservados</p>
+      </div>
+    </footer>
+  </body>
+</html>

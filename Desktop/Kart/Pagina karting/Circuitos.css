@@ -1,0 +1,379 @@
+/* Reset de estilos y otras configuraciones */
+* {
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+    font-family: "Cal Sans", sans-serif;
+}
+/*
+paleta de colores
+  #ee0e0e,
+    #ee4242,
+    #fd7b7b,
+    #565656,
+    #989898,
+*/
+
+body {
+    background-size: 500%;
+    animation: fanimado 20s infinite;  
+}
+.wrapper {
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%;
+    height: 100vh; 
+    background: linear-gradient(
+        90deg,
+        rgb(0, 0, 0) 0%,
+        rgb(0, 0, 0) 35%,
+        rgb(51, 51, 51) 100%
+      );
+    z-index: -1; 
+}
+.box div{
+    position: absolute;
+    box-sizing: content-box;
+    width: 60px;
+    height: 60px;
+    background-color: transparent;
+    border: 6px solid rgba(255, 255, 255, 0.8);
+
+
+}
+.box div:nth-child(1){
+    top: 12%;
+    left: 42%;
+    animation: animate 10s linear infinite;
+}
+
+.box div:nth-child(2){
+    top: 70%;
+    left: 50%;
+    animation: animate 7s linear infinite;
+}
+
+.box div:nth-child(3){
+    top: 17%;
+    left: 6%;
+    animation: animate 9s linear infinite;
+}
+
+.box div:nth-child(4){
+    top: 20%;
+    left: 60%;
+    animation: animate 10s linear infinite;
+}
+
+.box div:nth-child(5){
+    top: 67%;
+    left: 10%;
+    animation: animate 6s linear infinite;
+}
+
+.box div:nth-child(6){
+    top: 80%;
+    left: 70%;
+    animation: animate 12s linear infinite;
+}
+
+.box div:nth-child(7){
+    top: 60%;
+    left: 80%;
+    animation: animate 15s linear infinite;
+}
+
+.box div:nth-child(8){
+    top: 32%;
+    left: 70%;
+    animation: animate 16s linear infinite;
+}
+
+.box div:nth-child(9){
+    top: 90%;
+    left: 25%;
+    animation: animate 9s linear infinite;
+}
+
+.box div:nth-child(10){
+    top: 20%;
+    left: 80%;
+    animation: animate 5s linear infinite;
+}
+
+
+.box div:nth-child(11){
+    top: 4%;
+    left: 100%;
+    animation: animate 9s linear infinite;
+}
+
+.box div:nth-child(12){
+    top: 23%;
+    left: 100%;
+    animation: animate 7s linear infinite;
+}
+
+.box div:nth-child(n+13) {
+    top: calc(10% * (var(--i) + 1)); 
+    left: calc(10% * (var(--i) + 1)); 
+    animation-duration: calc(5s + var(--i) * 2s); 
+}
+/*SECCION FIN DE FONDO*/
+
+
+@keyframes animate{
+    0%{
+        transform: scale(0) translateY(0) rotate(0);
+        opacity: 1;
+    }
+    100%{
+        transform: scale(1.3) translateY(-90px) rotate(360deg);
+        opacity: 0;
+    }
+
+}
+
+
+.title {
+    letter-spacing: 2px;
+    margin-top: 20px;
+    height: auto;
+    padding: 2px;
+    font-size: 50px;
+    font-weight: bold;
+    color: white;
+    text-align: center;
+    transform: translateY(30px);
+    text-shadow: 2px 2px 10px rgba(0, 0, 0, 0.5); 
+    animation: title-animation 1.5s ease-out forwards;
+    cursor: pointer;
+}
+/*EMPIEZA EL HEADER*/
+a {
+  text-decoration: none;
+  color: white;
+  font-size: 1.3rem;
+}
+
+header {
+  display: flex;
+  min-height: 50px;
+background: #FF0000E6;
+background: linear-gradient(-90deg, rgba(255, 0, 0, 1) 57%, rgba(255, 255, 255, 1) 94%);
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+
+}
+header.hide-header {
+  transform: translateY(-200%);
+  transition: transform 0.3s ease-in-out;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+}
+
+.logo img {
+  height: 70px;
+  margin-left: 20px;
+}
+
+nav a {
+  margin-right: 20px;
+  color: rgb(255, 255, 255);
+  font-weight: 300;
+  padding-right: 5px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+nav a:hover {
+  color: rgb(0, 0, 0);
+  transform: scale(1.1);
+ 
+}
+/*RESPÓNSIVE*/
+@media (max-width: 700px) {
+  header {
+    flex-direction: column;
+  }
+
+  nav {
+    padding: 10px 0px;
+  }
+}
+/* Flexbox Container */
+
+/* Contenedor principal con Flexbox */
+.conjuntos {
+    display: flex;
+    flex-wrap: wrap; /* Para que se ajusten en pantallas pequeñas */
+    justify-content: center; /* Centra los elementos */
+    gap: 20px; /* Espacio entre imágenes */
+    padding: 20px;
+    margin-top: 40px;
+}
+
+/* Contenedor individual para cada imagen y su texto */
+.circuito {
+    position: relative;
+    width: 600px; /* Mantiene el tamaño uniforme */
+    height: 350px; /* Ajusta según necesites */
+    overflow: hidden;
+}
+
+/* Estilizar las imágenes */
+.circuito img {
+    margin: 20px;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+    opacity: 0.7;
+}
+
+/* Animación hover en la imagen */
+.circuito:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+    transition: 0.6s ease;
+    box-shadow: 0px 20px 40px rgba(0, 0, 0, 0.7);
+    opacity: 1;
+    filter: contrast(120%);
+}
+
+/* Texto sobre la imagen */
+.circuito h4 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    color: white;
+    font-size: 20px;
+    font-weight: 700;
+    text-align: center;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    text-shadow: 0px 15px 30px rgba(0, 0, 0, 0.5);
+    transition: transform 0.3s ease, opacity 0.3s ease;
+}
+
+.circuito:hover h4 {
+    transition: 0.6s ease;
+    transform: translate(-50%, -50%) scale(1.1);
+    opacity: 1;
+    cursor: pointer;
+}
+
+
+   
+  
+
+
+/* Footer */
+
+footer {
+    font-family: sans-serif;
+    margin-top: 25px;
+    padding: 2px 0;  
+    color: white;
+    background: black;
+    
+}
+.container2 {
+    width: 1140px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+}
+
+.footer-content, .footer-links {
+    width: 30%; 
+    margin: 10px; 
+    padding: 7px;
+}
+
+h3 {
+    font-size: 24px; 
+    margin-bottom: 15px;
+    text-align: center;
+    color: white; 
+}
+.footer-content{
+    color: white;
+    font-weight: 700;
+}
+.footer-content ul, .footer-links ul {
+    padding: 0;
+    list-style-type: none;
+}
+
+.footer-content ul li, .footer-links ul li {
+    text-align: center;
+    padding: 7px;
+    position: relative; 
+}
+
+.footer-content ul li::before, .footer-links ul li::before {
+    content: '';
+    position: absolute;
+    transform: translate(-50%, -50%);
+    left: 50%;
+    top: 100%;
+    width: 0;
+    height: 2px;
+    background-color: red;
+    transition-duration: .5s;
+}
+
+.footer-content ul li:hover::before, .footer-links ul li:hover::before {
+    width: 70px;
+}
+
+.social-icons {
+    text-align: center;
+    padding: 0;
+}
+
+.social-icons li {
+    display: inline-block;
+    text-align: center;
+    padding: 10px;
+}
+
+.social-icons i {
+    color: white; 
+    font-size: 30px; 
+    transition: color 0.3s, transform 0.3s; 
+}
+
+a {
+    color: white;
+    text-decoration: none;
+
+}
+
+a:hover {
+    color: red; 
+    font-size: 22px; 
+    transform: scale(1.1); 
+}
+
+.social-icons i:hover {
+    color: red; 
+    transform: scale(1.1); 
+}
+
+.botton-bar {
+    text-align: center;
+    padding: 15px 0; 
+    margin-top: 50px;
+    color: grey;
+    font-size: 16px;
+    border-top: 1px solid black; 
+}

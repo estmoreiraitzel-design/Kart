@@ -1,0 +1,402 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: sans-serif;
+
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+/**/
+.wrapper {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #333;
+  z-index: -1;
+}
+.wrapper2 {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100vh;
+  background-color: #333;
+  z-index: -1;
+}
+
+.box div {
+  position: absolute;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 6px solid rgba(255, 255, 255, 0.8);
+}
+.box div:nth-child(1) {
+  top: 12%;
+  left: 42%;
+  animation: animate 10s linear infinite;
+}
+
+.box div:nth-child(2) {
+  top: 70%;
+  left: 50%;
+  animation: animate 7s linear infinite;
+}
+
+.box div:nth-child(3) {
+  top: 17%;
+  left: 6%;
+  animation: animate 9s linear infinite;
+}
+
+.box div:nth-child(4) {
+  top: 20%;
+  left: 60%;
+  animation: animate 10s linear infinite;
+}
+
+.box div:nth-child(5) {
+  top: 67%;
+  left: 10%;
+  animation: animate 6s linear infinite;
+}
+
+.box div:nth-child(6) {
+  top: 80%;
+  left: 70%;
+  animation: animate 12s linear infinite;
+}
+
+.box div:nth-child(7) {
+  top: 60%;
+  left: 80%;
+  animation: animate 15s linear infinite;
+}
+
+.box div:nth-child(8) {
+  top: 32%;
+  left: 70%;
+  animation: animate 16s linear infinite;
+}
+
+.box div:nth-child(9) {
+  top: 90%;
+  left: 25%;
+  animation: animate 9s linear infinite;
+}
+
+.box div:nth-child(10) {
+  top: 20%;
+  left: 80%;
+  animation: animate 5s linear infinite;
+}
+
+.box div:nth-child(11) {
+  top: 4%;
+  left: 100%;
+  animation: animate 9s linear infinite;
+}
+
+.box div:nth-child(12) {
+  top: 23%;
+  left: 100%;
+  animation: animate 7s linear infinite;
+}
+
+.box div:nth-child(12) {
+  top: 67%;
+  left: 76%;
+  animation: animate 17s linear infinite;
+}
+
+@keyframes animate {
+  0% {
+    transform: scale(0) translateY(0) rotate(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(1.3) translateY(-90px) rotate(360deg);
+    opacity: 0;
+  }
+}
+
+.formulario {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 400px;
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.6);
+}
+
+.formulario h1 {
+  text-align: center;
+  padding-bottom: 20px;
+  border-bottom: 1px solid silver;
+}
+
+.formulario form {
+  padding: 0 40px;
+  box-sizing: border-box;
+}
+
+.username,
+.password {
+  position: relative;
+  border-bottom: 2px solid silver;
+  margin: 30px 0;
+}
+
+.username input,
+.password input {
+  width: 100%;
+  padding: 0 5px;
+  height: 50px;
+  font-size: px;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+.username label,
+.password label {
+  position: absolute;
+  top: 70%;
+  left: 5px;
+  color: #848484;
+  transform: translateY(-50%);
+  font-size: 16px;
+  pointer-events: none;
+  transition: all 0.3s ease-out;
+}
+
+.username span::before,
+.password span::before {
+  content: " ";
+  position: absolute;
+  top: 40px;
+  left: 0;
+  width: 0%;
+  height: 2px;
+  background: #cd1a1a;
+  transition: 0.5s;
+}
+
+.username input:focus ~ label,
+.password input:focus ~ label {
+  top: 5px;
+  color: #cd1a1a;
+  font-size: 12px;
+}
+
+.username input:focus ~ span::after,
+.password input:focus ~ span::after {
+  width: 100%;
+}
+
+.username input:not(:focus):valid ~ label,
+.password input:not(:focus):valid ~ label {
+  top: 5px;
+  color: #cd1a1a;
+  font-size: 12px;
+}
+
+.recordar {
+  margin: 10px 0;
+  color: blue;
+  cursor: pointer;
+  text-align: center;
+}
+
+.recordar:hover {
+  text-decoration: underline;
+}
+
+.contraseña {
+  margin: 10px 0;
+  text-align: center;
+}
+
+input[type="submit"] {
+  width: 100%;
+  height: 50px;
+  border: 1px solid #cd1a1a;
+  background-color: #cd1a1a;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 20px;
+}
+
+input[type="submit"]:hover {
+  background-color: #900;
+}
+.registrarse {
+  text-align: center;
+  place-content: center;
+}
+.registrarse a {
+  color: #cd1a1a;
+  text-decoration: none;
+}
+
+.registrarse a:hover {
+  text-decoration: underline;
+}
+/* ===== FORMULARIO DE REGISTRO ===== */
+
+/* contenedor principal (permite scroll si es largo) */
+.contenedor-form {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-y: auto;
+  padding: 40px 10px;
+  box-sizing: border-box;
+}
+
+.formulario2 {
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  border-radius: 15px;
+  padding: 25px 20px;
+  box-shadow: 0px 10px 30px rgba(0, 0, 0, 0.6);
+  animation: aparecer 0.4s ease-in-out;
+}
+
+@keyframes aparecer {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.formulario2 h1 {
+  text-align: center;
+  padding-bottom: 15px;
+  border-bottom: 1px solid silver;
+  color: #cd1a1a;
+}
+
+.formulario2 form {
+  padding: 0 10px;
+  box-sizing: border-box;
+}
+
+.username2,
+.password2,
+.fechanacimiento {
+  position: relative;
+  border-bottom: 2px solid silver;
+  margin: 25px 0;
+}
+
+.username2 input,
+.password2 input,
+.fechanacimiento input {
+  width: 100%;
+  padding: 0 5px;
+  height: 40px;
+  font-size: 14px;
+  border: none;
+  background: none;
+  outline: none;
+}
+
+.username2 label,
+.password2 label,
+.fechanacimiento label {
+  position: absolute;
+  top: 50%;
+  left: 5px;
+  color: #848484;
+  transform: translateY(-50%);
+  font-size: 16px;
+  pointer-events: none;
+  transition: all 0.3s ease-in-out;
+}
+
+.username2 input:focus ~ label,
+.password2 input:focus ~ label,
+.fechanacimiento input:focus ~ label {
+  top: 5px;
+  color: #cd1a1a;
+  font-size: 12px;
+}
+
+.username2 input:not(:focus):valid ~ label,
+.password2 input:not(:focus):valid ~ label,
+.fechanacimiento input:not(:focus):valid ~ label {
+  top: 5px;
+  color: #cd1a1a;
+  font-size: 12px;
+}
+
+input[type="submit"] {
+  width: 100%;
+  height: 50px;
+  border: 1px solid #cd1a1a;
+  background-color: #cd1a1a;
+  color: white;
+  font-size: 16px;
+  cursor: pointer;
+  border-radius: 5px;
+  margin-top: 20px;
+  transition: background 0.3s ease;
+}
+
+input[type="submit"]:hover {
+  background-color: #900;
+}
+
+.recordar,
+.contraseña,
+.registrarse {
+  text-align: center;
+  margin: 10px 0;
+}
+
+.recordar {
+  color: blue;
+  cursor: pointer;
+}
+
+.recordar:hover {
+  text-decoration: underline;
+}
+
+.registrarse a {
+  color: #cd1a1a;
+  text-decoration: none;
+}
+
+.registrarse a:hover {
+  text-decoration: underline;
+}
+
+/* ==== RESPONSIVE ==== */
+@media (max-height: 700px) {
+  .contenedor-form {
+    align-items: flex-start;
+  }
+  .formulario2 {
+    margin-top: 40px;
+    margin-bottom: 40px;
+  }
+}
